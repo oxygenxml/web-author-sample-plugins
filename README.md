@@ -102,6 +102,9 @@ http://example.org:8443/oxygen-xml-web-author/app/oxygen.html
 ### [web-author-table-cell-computed-values](web-author-table-cell-computed-values) 
 Plugin that allows you to add automatically-computed values in a table cell.
 
+### [web-author-toggle-tags-shortcut](web-author-toggle-tags-shortcut)
+Sample plugin that adds a keyboard shortcut (Alt+Shift+T) that toggles the tags display mode between `Full Tags with Attributes` and `No Tags`.
+
 ### [web-author-validation-problems-filter](web-author-validation-problems-filter)
 Sample plugin that removes all the warnings from the validation result list.
 
