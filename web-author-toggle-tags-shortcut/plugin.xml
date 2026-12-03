@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The plugin.dtd file is located in the OXYGEN_INSATALL_DIR/plugins directory -->
+<!DOCTYPE plugin SYSTEM "../plugin.dtd">
+
+<plugin
+    class="ro.sync.exml.plugin.Plugin"
+    id="web-author-toggle-tags-shortcut"
+    name="Web Author Toggle Tags Shortcut"
+    description="Adds a keyboard shortcut (Alt+Shift+T) that toggles between 'Full Tags with Attributes' and 'No Tags'"
+    version="1.0"
+    vendor="Syncro Soft">
+</plugin>
